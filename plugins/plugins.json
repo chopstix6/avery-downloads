@@ -8,7 +8,14 @@
       "file": "business-0.5.1.zip",
       "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/business-0.5.1.zip",
       "sha256": "714237755aacf02914445d1e603a66ec558b47e8d7fae7a2b7d77f78dadbad13",
-      "size": 85529
+      "size": 85529,
+      "store": {
+        "summary": "For small service businesses: answers new customers, follows up on quotes, asks happy clients for reviews and gives you a morning summary. Nothing goes to a client without your OK.",
+        "price": "US$9 a month or US$79 a year",
+        "trial_days": 14,
+        "buy_url": "https://buy.polar.sh/polar_cl_JHzyhZRmJUyZdJbts6AaUMeHbpEHsVLbnoydT3PPi8h",
+        "order": 3
+      }
     },
     {
       "id": "app.assistant.pilot",
@@ -18,7 +25,14 @@
       "file": "pilot-0.4.0.zip",
       "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/pilot-0.4.0.zip",
       "sha256": "fbcf6b9afc39cfb7de11c2b95712488f92ae5e2efc4685f13c0d3bca1bd335b1",
-      "size": 91719
+      "size": 91719,
+      "store": {
+        "summary": "Avery uses your apps and websites for you: it clicks and types step by step, shows where it's working, and asks before anything risky.",
+        "price": "US$9 a month or US$79 a year",
+        "trial_days": 14,
+        "buy_url": "https://buy.polar.sh/polar_cl_RRMRhjrYBgdmGjeFBu0ZcKi64ftp4h5O2GdKC3U042W",
+        "order": 4
+      }
     },
     {
       "id": "app.assistant.telegram",
@@ -28,7 +42,14 @@
       "file": "telegram-0.2.0.zip",
       "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/telegram-0.2.0.zip",
       "sha256": "e74033519de523d70f251b1edff3b803434fa52de1a6a57c7687b793dff0ce32",
-      "size": 54705
+      "size": 54705,
+      "store": {
+        "summary": "Message Avery from your phone, by typing or with a voice message. Your computer needs to be on.",
+        "price": "",
+        "trial_days": 0,
+        "buy_url": "",
+        "order": 1
+      }
     },
     {
       "id": "app.assistant.webreader",
@@ -38,7 +59,14 @@
       "file": "webreader-0.1.1.zip",
       "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/webreader-0.1.1.zip",
       "sha256": "fd8b65cce213a58dd29dee269f02b37a557ea182e4589903ce0fc5ea65e51e76",
-      "size": 59989
+      "size": 59989,
+      "store": {
+        "summary": "Avery reads web pages and YouTube videos for you and tells you what they say.",
+        "price": "",
+        "trial_days": 0,
+        "buy_url": "",
+        "order": 2
+      }
     }
   ]
 }
