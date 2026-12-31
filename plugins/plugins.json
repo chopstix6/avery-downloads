@@ -1,0 +1,44 @@
+{
+  "plugins": [
+    {
+      "id": "app.assistant.business",
+      "name": "Business Assistant",
+      "version": "0.5.1",
+      "notes": "Installs again cleanly over an older copy.",
+      "file": "business-0.5.1.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/business-0.5.1.zip",
+      "sha256": "714237755aacf02914445d1e603a66ec558b47e8d7fae7a2b7d77f78dadbad13",
+      "size": 85529
+    },
+    {
+      "id": "app.assistant.pilot",
+      "name": "Pilot",
+      "version": "0.4.0",
+      "notes": "14-day free trial, then a licence key.",
+      "file": "pilot-0.4.0.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/pilot-0.4.0.zip",
+      "sha256": "fbcf6b9afc39cfb7de11c2b95712488f92ae5e2efc4685f13c0d3bca1bd335b1",
+      "size": 91719
+    },
+    {
+      "id": "app.assistant.telegram",
+      "name": "Telegram",
+      "version": "0.2.0",
+      "notes": "Voice notes: send Avery a voice message and it's written out for you.",
+      "file": "telegram-0.2.0.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/telegram-0.2.0.zip",
+      "sha256": "e74033519de523d70f251b1edff3b803434fa52de1a6a57c7687b793dff0ce32",
+      "size": 54705
+    },
+    {
+      "id": "app.assistant.webreader",
+      "name": "Web Reader",
+      "version": "0.1.1",
+      "notes": "YouTube captions work more reliably.",
+      "file": "webreader-0.1.1.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/webreader-0.1.1.zip",
+      "sha256": "fd8b65cce213a58dd29dee269f02b37a557ea182e4589903ce0fc5ea65e51e76",
+      "size": 59989
+    }
+  ]
+}
