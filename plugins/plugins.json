@@ -3,12 +3,12 @@
     {
       "id": "app.assistant.business",
       "name": "Business Assistant",
-      "version": "0.5.1",
-      "notes": "Installs again cleanly over an older copy.",
-      "file": "business-0.5.1.zip",
-      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/business-0.5.1.zip",
-      "sha256": "714237755aacf02914445d1e603a66ec558b47e8d7fae7a2b7d77f78dadbad13",
-      "size": 85529,
+      "version": "0.5.2",
+      "notes": "Easier setup: five plain steps, and texts and calls only if you want them.",
+      "file": "business-0.5.2.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/business-0.5.2.zip",
+      "sha256": "8253fbc3deed8619b22c35324c653f42b2af29a3a6e551189613790b5b473b0f",
+      "size": 87297,
       "store": {
         "summary": "For small service businesses: answers new customers, follows up on quotes, asks happy clients for reviews and gives you a morning summary. Nothing goes to a client without your OK.",
         "price": "US$9 a month or US$79 a year",
