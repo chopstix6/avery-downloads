@@ -18,6 +18,23 @@
       }
     },
     {
+      "id": "app.assistant.personal",
+      "name": "Personal Assistant",
+      "version": "0.1.0",
+      "notes": "First release: find your subscriptions and their monthly total (free), renewal warnings, help cancelling, restaurant tables and birthdays.",
+      "file": "personal-0.1.0.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/personal-0.1.0.zip",
+      "sha256": "12edf1af638f222808561170da66f90d3e2e2b8887d1e2c451967fe75b304b44",
+      "size": 65638,
+      "store": {
+        "summary": "Finds every subscription in your email and what they cost you each month, free. Then warns you before renewals and free trials end, helps you cancel safely, books restaurant tables and remembers birthdays.",
+        "price": "Free basics; US$5 a month or US$45 a year",
+        "trial_days": 14,
+        "buy_url": "https://buy.polar.sh/polar_cl_EqhWP4XZ9RGxNqIlzg4gzJN4RjwYGNseFQ11e3F0B3F",
+        "order": 5
+      }
+    },
+    {
       "id": "app.assistant.pilot",
       "name": "Pilot",
       "version": "0.4.1",
