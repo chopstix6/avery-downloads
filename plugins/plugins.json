@@ -18,6 +18,23 @@
       }
     },
     {
+      "id": "app.assistant.inbox",
+      "name": "Inbox",
+      "version": "0.8.3",
+      "notes": "Reads and drafts your Gmail, Outlook and Hotmail email. Never sends without your OK.",
+      "file": "inbox-0.8.3.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/inbox-0.8.3.zip",
+      "sha256": "602d54bf7d50243904464b9d3bebb022dd1feb7c98ff1bef9ffc82752bfe3c88",
+      "size": 91935,
+      "store": {
+        "summary": "Avery reads, sorts and drafts your email. Outlook and Hotmail work for everyone; Gmail is in beta for the first 100 people.",
+        "price": "",
+        "trial_days": 0,
+        "buy_url": "",
+        "order": 0
+      }
+    },
+    {
       "id": "app.assistant.personal",
       "name": "Personal Assistant",
       "version": "0.1.0",
