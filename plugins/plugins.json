@@ -37,12 +37,12 @@
     {
       "id": "app.assistant.personal",
       "name": "Personal Assistant",
-      "version": "0.3.0",
-      "notes": "New: your daily brief by text or call. Say \u201cdaily brief by text\u201d, confirm your number with a code, and Avery sends your day to your phone each morning (with a licence). Also: restaurant tables search the right town and never claim a table was found.",
-      "file": "personal-0.3.0.zip",
-      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/personal-0.3.0.zip",
-      "sha256": "81b67211143adc350bcf48e579ad84c4402f194d186dc2781de56f3deb6e8574",
-      "size": 76618,
+      "version": "0.3.1",
+      "notes": "New: set up your daily brief by text or call right in Settings: choose Text or Call, type your mobile number and a time, press Save, then type the code we text you in Avery's chat. You can still just say \u201cdaily brief by text\u201d.",
+      "file": "personal-0.3.1.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/personal-0.3.1.zip",
+      "sha256": "273de1569fe4a95a2ab61a27da7a55e687e29fb67b9e87a440d9abf175ae671a",
+      "size": 78105,
       "store": {
         "summary": "Finds every subscription in your email and what they cost you each month, free. Then warns you before renewals and free trials end, helps you cancel safely, books restaurant tables and remembers birthdays.",
         "price": "Free basics; US$5 a month or US$45 a year",
