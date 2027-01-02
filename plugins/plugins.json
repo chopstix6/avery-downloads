@@ -37,12 +37,12 @@
     {
       "id": "app.assistant.personal",
       "name": "Personal Assistant",
-      "version": "0.2.0",
-      "notes": "Restaurant tables now search the right town and never claim a table was found. Set your city, province or state and country, or just say where you are. Can send the booking link to your phone.",
-      "file": "personal-0.2.0.zip",
-      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/personal-0.2.0.zip",
-      "sha256": "d0e70b481b7f29749b5ba377eae3474c135963c3990c09d3da41f43e21c5aed4",
-      "size": 69050,
+      "version": "0.3.0",
+      "notes": "New: your daily brief by text or call. Say \u201cdaily brief by text\u201d, confirm your number with a code, and Avery sends your day to your phone each morning (with a licence). Also: restaurant tables search the right town and never claim a table was found.",
+      "file": "personal-0.3.0.zip",
+      "url": "https://raw.githubusercontent.com/chopstix6/avery-downloads/main/plugins/personal-0.3.0.zip",
+      "sha256": "81b67211143adc350bcf48e579ad84c4402f194d186dc2781de56f3deb6e8574",
+      "size": 76618,
       "store": {
         "summary": "Finds every subscription in your email and what they cost you each month, free. Then warns you before renewals and free trials end, helps you cancel safely, books restaurant tables and remembers birthdays.",
         "price": "Free basics; US$5 a month or US$45 a year",
